@@ -1,0 +1,18 @@
+# Environments
+venv/
+python_bin/
+client/node_modules/
+
+# Caches & Logs
+__pycache__/
+*.pyc
+.pytest_cache/
+server/database.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Allowed ML Artifacts
+!server/model_artifacts/
+!models/yolo_parts.pt
